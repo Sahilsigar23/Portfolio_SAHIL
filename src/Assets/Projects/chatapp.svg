@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130e24"/>
+      <stop offset="100%" stop-color="#1c1435"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="402" rx="14" fill="#18122b" stroke="#c770f0" stroke-opacity="0.3" stroke-width="1.5"/>
+  <rect x="24" y="24" width="752" height="44" rx="14" fill="#21183c"/>
+  <circle cx="52" cy="46" r="6" fill="#ff5f56"/>
+  <circle cx="72" cy="46" r="6" fill="#ffbd2e"/>
+  <circle cx="92" cy="46" r="6" fill="#27c93f"/>
+  <text x="122" y="51" fill="#e2d9f3" font-family="monospace" font-size="14" font-weight="bold">Real-Time Chat · Socket.IO Instant Messaging</text>
+  <rect x="615" y="34" width="140" height="24" rx="12" fill="#27c93f" fill-opacity="0.18" stroke="#27c93f" stroke-opacity="0.5"/>
+  <text x="640" y="50" fill="#6ee7b7" font-family="monospace" font-size="11">LIVE SOCKET</text>
+  <!-- Sidebar -->
+  <rect x="46" y="88" width="210" height="314" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="64" y="118" fill="#c770f0" font-family="sans-serif" font-size="13" font-weight="bold">CHANNELS</text>
+  <rect x="62" y="136" width="178" height="52" rx="8" fill="#251a45" stroke="#c770f0" stroke-opacity="0.4"/>
+  <circle cx="84" cy="162" r="10" fill="#c770f0"/>
+  <circle cx="91" cy="169" r="3.5" fill="#27c93f"/>
+  <text x="104" y="159" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">Engineering</text>
+  <text x="104" y="176" fill="#b8a8d8" font-family="sans-serif" font-size="11">Active now</text>
+  <rect x="62" y="200" width="178" height="52" rx="8" fill="#191230"/>
+  <circle cx="84" cy="226" r="10" fill="#7c3aed"/>
+  <text x="104" y="223" fill="#e2d9f3" font-family="sans-serif" font-size="13">Design Sync</text>
+  <text x="104" y="240" fill="#9c8cb9" font-family="sans-serif" font-size="11">Media shared</text>
+  <rect x="62" y="264" width="178" height="52" rx="8" fill="#191230"/>
+  <circle cx="84" cy="290" r="10" fill="#6d28d9"/>
+  <text x="104" y="287" fill="#e2d9f3" font-family="sans-serif" font-size="13">Deployments</text>
+  <text x="104" y="304" fill="#9c8cb9" font-family="sans-serif" font-size="11">Online</text>
+  <!-- Chat area -->
+  <rect x="274" y="88" width="480" height="314" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <!-- Incoming bubble -->
+  <rect x="296" y="114" width="280" height="54" rx="12" fill="#1e1638"/>
+  <text x="314" y="137" fill="#ffffff" font-family="sans-serif" font-size="13">Pushed the latest API build!</text>
+  <text x="314" y="156" fill="#9c8cb9" font-family="monospace" font-size="11">10:42 AM · Delivered</text>
+  <!-- Outgoing bubble -->
+  <rect x="440" y="184" width="292" height="54" rx="12" fill="#7c3aed" fill-opacity="0.45" stroke="#c770f0" stroke-opacity="0.5"/>
+  <text x="458" y="207" fill="#ffffff" font-family="sans-serif" font-size="13">Awesome, Socket.IO sync is live.</text>
+  <text x="458" y="226" fill="#e9d5ff" font-family="monospace" font-size="11">10:43 AM · Read</text>
+  <!-- Media attachment preview -->
+  <rect x="296" y="254" width="250" height="68" rx="12" fill="#1e1638" stroke="#c770f0" stroke-opacity="0.3"/>
+  <rect x="312" y="268" width="44" height="40" rx="6" fill="#c770f0" fill-opacity="0.3"/>
+  <text x="368" y="286" fill="#e9d5ff" font-family="sans-serif" font-size="12" font-weight="bold">architecture-diagram.png</text>
+  <text x="368" y="303" fill="#9c8cb9" font-family="monospace" font-size="11">Media Attachment · 1.2 MB</text>
+  <!-- Input bar -->
+  <rect x="296" y="340" width="436" height="42" rx="10" fill="#1b1433" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="314" y="366" fill="#8b7aa8" font-family="sans-serif" font-size="13">Type a message...</text>
+  <rect x="658" y="347" width="64" height="28" rx="7" fill="#c770f0"/>
+  <text x="674" y="365" fill="#140f23" font-family="sans-serif" font-size="12" font-weight="bold">Send</text>
+</svg>

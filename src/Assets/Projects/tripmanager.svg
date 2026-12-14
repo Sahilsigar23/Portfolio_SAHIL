@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130e24"/>
+      <stop offset="100%" stop-color="#1d1438"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="402" rx="14" fill="#18122b" stroke="#c770f0" stroke-opacity="0.3" stroke-width="1.5"/>
+  <rect x="24" y="24" width="752" height="44" rx="14" fill="#21183c"/>
+  <circle cx="52" cy="46" r="6" fill="#ff5f56"/>
+  <circle cx="72" cy="46" r="6" fill="#ffbd2e"/>
+  <circle cx="92" cy="46" r="6" fill="#27c93f"/>
+  <text x="122" y="51" fill="#e2d9f3" font-family="monospace" font-size="14" font-weight="bold">TripManager · AI Itinerary &amp; Interactive Map</text>
+  <!-- Left: Interactive Leaflet Map -->
+  <rect x="46" y="88" width="380" height="314" rx="12" fill="#100b1e" stroke="#c770f0" stroke-opacity="0.3"/>
+  <!-- Map grid lines -->
+  <path d="M46 165 H426 M46 245 H426 M46 325 H426 M140 88 V402 M236 88 V402 M332 88 V402" stroke="#c770f0" stroke-opacity="0.12" stroke-width="1"/>
+  <!-- Route path -->
+  <path d="M115 320 C165 250, 210 270, 240 205 C270 140, 325 180, 360 135" stroke="#c770f0" stroke-width="3.5" stroke-dasharray="8 6" fill="none"/>
+  <!-- Location pins -->
+  <circle cx="115" cy="320" r="10" fill="#c770f0"/>
+  <circle cx="115" cy="320" r="4" fill="#ffffff"/>
+  <circle cx="240" cy="205" r="10" fill="#a855f7"/>
+  <circle cx="240" cy="205" r="4" fill="#ffffff"/>
+  <circle cx="360" cy="135" r="11" fill="#6ee7b7"/>
+  <circle cx="360" cy="135" r="4" fill="#0f172a"/>
+  <rect x="66" y="346" width="190" height="36" rx="8" fill="#1e1538" stroke="#c770f0" stroke-opacity="0.4"/>
+  <text x="80" y="369" fill="#e9d5ff" font-family="monospace" font-size="12">Leaflet Map · 3 Stops</text>
+  <!-- Right: AI Generated Itinerary -->
+  <rect x="444" y="88" width="310" height="314" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="464" y="118" fill="#c770f0" font-family="sans-serif" font-size="13" font-weight="bold">GEMINI DAY-BY-DAY PLAN</text>
+  <rect x="464" y="136" width="270" height="74" rx="8" fill="#1e1638" stroke="#c770f0" stroke-opacity="0.35"/>
+  <text x="480" y="160" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Day 1 · Old Town &amp; Viewpoints</text>
+  <text x="480" y="182" fill="#b8a8d8" font-family="sans-serif" font-size="12">09:00 AM · Historic Square</text>
+  <text x="480" y="198" fill="#9c8cb9" font-family="sans-serif" font-size="11">Curated local spots &amp; routes</text>
+  <rect x="464" y="224" width="270" height="74" rx="8" fill="#191230" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="480" y="248" fill="#ffffff" font-family="sans-serif" font-size="14" font-weight="bold">Day 2 · Coastal Trail</text>
+  <text x="480" y="270" fill="#b8a8d8" font-family="sans-serif" font-size="12">02:30 PM · Sunset Harbor</text>
+  <text x="480" y="286" fill="#9c8cb9" font-family="sans-serif" font-size="11">Weather-aware recommendations</text>
+  <rect x="464" y="316" width="270" height="58" rx="8" fill="#191230" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="480" y="342" fill="#6ee7b7" font-family="monospace" font-size="12">Firebase Auth · Saved Trips</text>
+  <text x="480" y="360" fill="#9c8cb9" font-family="sans-serif" font-size="11">Synced across devices</text>
+</svg>

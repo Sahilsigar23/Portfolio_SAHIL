@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#130e24"/>
+      <stop offset="100%" stop-color="#1c1435"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="402" rx="14" fill="#18122b" stroke="#c770f0" stroke-opacity="0.3" stroke-width="1.5"/>
+  <rect x="24" y="24" width="752" height="44" rx="14" fill="#21183c"/>
+  <circle cx="52" cy="46" r="6" fill="#ff5f56"/>
+  <circle cx="72" cy="46" r="6" fill="#ffbd2e"/>
+  <circle cx="92" cy="46" r="6" fill="#27c93f"/>
+  <text x="122" y="51" fill="#e2d9f3" font-family="monospace" font-size="14" font-weight="bold">WatchLens · Player-Event State Machine</text>
+  <rect x="600" y="34" width="154" height="24" rx="12" fill="#c770f0" fill-opacity="0.2" stroke="#c770f0" stroke-opacity="0.5"/>
+  <text x="618" y="50" fill="#f0abfc" font-family="monospace" font-size="11">VERIFIED WATCH</text>
+  <!-- Video Player Frame -->
+  <rect x="48" y="88" width="430" height="224" rx="12" fill="#0f0a1d" stroke="#c770f0" stroke-opacity="0.3"/>
+  <circle cx="263" cy="186" r="34" fill="#c770f0" fill-opacity="0.22" stroke="#c770f0" stroke-width="2"/>
+  <polygon points="254,170 254,202 282,186" fill="#e9b8ff"/>
+  <!-- Timeline bar showing watched vs skipped segments -->
+  <rect x="68" y="268" width="390" height="12" rx="6" fill="#2d234a"/>
+  <rect x="68" y="268" width="140" height="12" rx="6" fill="#c770f0"/>
+  <rect x="220" y="268" width="60" height="12" rx="3" fill="#473a6b"/>
+  <rect x="292" y="268" width="120" height="12" rx="6" fill="#c770f0"/>
+  <text x="68" y="298" fill="#d8b4fe" font-family="monospace" font-size="11">■ Watched (Active)</text>
+  <text x="230" y="298" fill="#8b7aa8" font-family="monospace" font-size="11">■ Skipped / Seeked</text>
+  <!-- Right stats panel -->
+  <rect x="498" y="88" width="254" height="224" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="518" y="118" fill="#c770f0" font-family="sans-serif" font-size="13" font-weight="bold">INTEGRITY TELEMETRY</text>
+  <text x="518" y="160" fill="#ffffff" font-family="monospace" font-size="30" font-weight="bold">42m 18s</text>
+  <text x="518" y="182" fill="#9c8cb9" font-family="sans-serif" font-size="12">True Watched Duration</text>
+  <rect x="518" y="206" width="214" height="1" fill="#ffffff" fill-opacity="0.1"/>
+  <text x="518" y="238" fill="#6ee7b7" font-family="monospace" font-size="22" font-weight="bold">STATE: PLAYING</text>
+  <text x="518" y="264" fill="#b8a8d8" font-family="sans-serif" font-size="12">Seek spikes filtered out</text>
+  <text x="518" y="286" fill="#b8a8d8" font-family="sans-serif" font-size="12">Vitest suite verified</text>
+  <!-- Bottom bar chart -->
+  <rect x="48" y="328" width="704" height="76" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="68" y="355" fill="#d8b4fe" font-family="monospace" font-size="12">WEEKLY TRUE WATCH TIME</text>
+  <rect x="290" y="352" width="38" height="32" rx="4" fill="#c770f0" fill-opacity="0.55"/>
+  <rect x="342" y="344" width="38" height="40" rx="4" fill="#c770f0" fill-opacity="0.8"/>
+  <rect x="394" y="358" width="38" height="26" rx="4" fill="#c770f0" fill-opacity="0.45"/>
+  <rect x="446" y="338" width="38" height="46" rx="4" fill="#c770f0"/>
+  <rect x="498" y="348" width="38" height="36" rx="4" fill="#c770f0" fill-opacity="0.7"/>
+  <rect x="550" y="342" width="38" height="42" rx="4" fill="#c770f0" fill-opacity="0.9"/>
+  <rect x="602" y="350" width="38" height="34" rx="4" fill="#c770f0" fill-opacity="0.65"/>
+  <rect x="654" y="340" width="38" height="44" rx="4" fill="#c770f0"/>
+</svg>

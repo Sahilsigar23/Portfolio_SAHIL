@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140f23"/>
+      <stop offset="100%" stop-color="#1e1336"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c770f0"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="18" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="402" rx="14" fill="#18122b" stroke="#c770f0" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Window header -->
+  <rect x="24" y="24" width="752" height="44" rx="14" fill="#21183c"/>
+  <circle cx="52" cy="46" r="6" fill="#ff5f56"/>
+  <circle cx="72" cy="46" r="6" fill="#ffbd2e"/>
+  <circle cx="92" cy="46" r="6" fill="#27c93f"/>
+  <text x="122" y="51" fill="#e2d9f3" font-family="monospace" font-size="14" font-weight="bold">GitHub Automation Bot · Webhook &amp; AI Triage</text>
+  <rect x="615" y="34" width="140" height="24" rx="12" fill="#27c93f" fill-opacity="0.16" stroke="#27c93f" stroke-opacity="0.5"/>
+  <text x="633" y="50" fill="#6ee7b7" font-family="monospace" font-size="11">HMAC VERIFIED</text>
+  <!-- Left panel: Repo events -->
+  <rect x="46" y="88" width="335" height="314" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="66" y="118" fill="#c770f0" font-family="sans-serif" font-size="13" font-weight="bold">WEBHOOK EVENT STREAM</text>
+  <rect x="66" y="136" width="295" height="68" rx="8" fill="#1e1638" stroke="#c770f0" stroke-opacity="0.35"/>
+  <text x="80" y="159" fill="#ffffff" font-family="monospace" font-size="13" font-weight="bold">issues.opened #142</text>
+  <text x="80" y="180" fill="#b8a8d8" font-family="sans-serif" font-size="12">AES-256-GCM Token Decrypted</text>
+  <rect x="295" y="148" width="52" height="20" rx="10" fill="#c770f0" fill-opacity="0.25"/>
+  <text x="306" y="162" fill="#e9b8ff" font-family="monospace" font-size="10">ASYNC</text>
+  <rect x="66" y="218" width="295" height="68" rx="8" fill="#191230" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="80" y="241" fill="#ffffff" font-family="monospace" font-size="13" font-weight="bold">pull_request.sync #89</text>
+  <text x="80" y="262" fill="#9c8cb9" font-family="sans-serif" font-size="12">Gemini Context Summary Dispatched</text>
+  <rect x="66" y="300" width="295" height="68" rx="8" fill="#191230" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="80" y="323" fill="#ffffff" font-family="monospace" font-size="13" font-weight="bold">slack.alert.sent</text>
+  <text x="80" y="344" fill="#9c8cb9" font-family="sans-serif" font-size="12">Priority: High · #eng-triage</text>
+  <!-- Right panel: Gemini AI Pipeline -->
+  <rect x="403" y="88" width="351" height="314" rx="12" fill="#120d22" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="425" y="118" fill="#c770f0" font-family="sans-serif" font-size="13" font-weight="bold">GEMINI AI ISSUE TRIAGE</text>
+  <rect x="425" y="138" width="307" height="122" rx="10" fill="url(#accent)" fill-opacity="0.14" stroke="#c770f0" stroke-opacity="0.45"/>
+  <text x="443" y="166" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="bold">Auto-Label &amp; Root Cause</text>
+  <rect x="443" y="182" width="76" height="22" rx="11" fill="#c770f0" fill-opacity="0.3"/>
+  <text x="456" y="197" fill="#f5d0fe" font-family="monospace" font-size="11">bug-fix</text>
+  <rect x="528" y="182" width="90" height="22" rx="11" fill="#7c3aed" fill-opacity="0.35"/>
+  <text x="541" y="197" fill="#ddd6fe" font-family="monospace" font-size="11">backend</text>
+  <rect x="443" y="218" width="265" height="8" rx="4" fill="#ffffff" fill-opacity="0.18"/>
+  <rect x="443" y="234" width="210" height="8" rx="4" fill="#ffffff" fill-opacity="0.12"/>
+  <!-- Bottom metrics -->
+  <rect x="425" y="280" width="146" height="100" rx="10" fill="#1a1333" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="443" y="316" fill="#c770f0" font-family="monospace" font-size="24" font-weight="bold">99.9%</text>
+  <text x="443" y="344" fill="#b8a8d8" font-family="sans-serif" font-size="12">Webhook Delivery</text>
+  <rect x="586" y="280" width="146" height="100" rx="10" fill="#1a1333" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="604" y="316" fill="#6ee7b7" font-family="monospace" font-size="24" font-weight="bold">256-GCM</text>
+  <text x="604" y="344" fill="#b8a8d8" font-family="sans-serif" font-size="12">Encrypted Secrets</text>
+</svg>
