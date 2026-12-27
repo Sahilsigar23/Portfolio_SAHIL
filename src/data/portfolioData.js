@@ -36,7 +36,7 @@ export const experienceData = [
   {
     role: "Software Development Engineer",
     company: "ZiffyHealth",
-    period: "April 2026 – Present",
+    period: "May 2026 – Nov 2026",
     location: "Remote",
     highlights: [
       "Contributing to a multi-tenant healthcare platform covering patient, clinic, doctor, and telemedicine workflows.",
